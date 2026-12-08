@@ -15,5 +15,7 @@ public class AppTest {
     @Test
     public void shouldAnswerWithTrue() {
         assertTrue(true);
+        assertTrue(true);  //added
+        assertTrue(true);  //added as well
     }
 }
